@@ -1,0 +1,23 @@
+{
+  "name": "netflix-clone-vue",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "aos": "^2.3.4",
+    "tailwindcss": "^4.1.13",
+    "vue": "^3.5.18",
+    "vue3-carousel": "^0.16.0"
+  },
+  "devDependencies": {
+    "@iconify/vue": "^5.0.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.1.2"
+  }
+}
